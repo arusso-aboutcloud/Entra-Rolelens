@@ -1986,7 +1986,12 @@
 <script>
   'use strict';
 
-  const API = 'https://rolelens-worker.russo-antonio76.workers.dev';
+  // Same-origin: Cloudflare Pages Functions (functions/api/[[path]].js) proxy
+  // this to the worker server-side, so the browser never talks to
+  // *.workers.dev directly -- some privacy-strict browser settings (e.g.
+  // Edge InPrivate's default tracking prevention) block that shared wildcard
+  // domain outright, which showed up as a false "Offline" status.
+  const API = '';
   const GH_ISSUES = 'https://github.com/arusso-aboutcloud/entra-rolelens/issues';
 
   // ── State ────────────────────────────────────────────────────────────
