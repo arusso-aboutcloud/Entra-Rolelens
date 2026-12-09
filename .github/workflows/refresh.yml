@@ -1,8 +1,19 @@
 name: Refresh role and task data
 
 on:
+  # Two offset schedules, not one. GitHub documents the `schedule` trigger as
+  # best-effort: runs "can be delayed during periods of high load", and on
+  # repos with lower activity they can be delayed for hours or dropped for
+  # the day entirely -- observed here directly (e.g. 2026-12-03's 01:00 run
+  # never fired at all; 2026-12-09's was still missing after 9+ hours).
+  # A single schedule has no way to notice or recover from that. A second,
+  # 12h-offset schedule gives GitHub's scheduler a second independent chance
+  # per day; the "Already refreshed today?" guard job below makes it safe
+  # for both to exist -- whichever one actually lands first does the work,
+  # the other is a near-free no-op.
   schedule:
-    - cron: '0 1 * * *'
+    - cron: '23 1 * * *'
+    - cron: '47 13 * * *'
   workflow_dispatch:
 
 # Least privilege: read-only by default; the refresh job below requests the
@@ -14,7 +25,33 @@ env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      already_done: ${{ steps.check.outputs.already_done }}
+    steps:
+      - name: Already refreshed today?
+        id: check
+        run: |
+          # Manual runs always proceed regardless of today's status.
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "already_done=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          today="$(date -u +%Y-%m-%d)"
+          last="$(curl -fsS https://entrarolelens.aboutcloud.io/api/status | python3 -c 'import json,sys; print(json.load(sys.stdin).get("last_updated",""))' || true)"
+          echo "today=$today last_updated=$last"
+          if [ "$today" = "$last" ]; then
+            echo "already_done=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "already_done=false" >> "$GITHUB_OUTPUT"
+          fi
+
   refresh:
+    needs: check
+    if: needs.check.outputs.already_done != 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write
