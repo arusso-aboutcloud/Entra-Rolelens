@@ -80,10 +80,6 @@ This keeps the one remaining manual step — seeding a task for a role Microsoft
 - ![Description updated](https://img.shields.io/badge/-Description%20updated-9A6700?style=for-the-badge) **Resource Policy Administrator** (2026-11-13)
 - ![Description updated](https://img.shields.io/badge/-Description%20updated-9A6700?style=for-the-badge) **Resource Policy Reader** (2026-11-13)
 - ![Description updated](https://img.shields.io/badge/-Description%20updated-9A6700?style=for-the-badge) **Resource Policy Evaluator** (2026-11-13)
-- ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **Resource Policy Administrator** (2026-11-12)
-- ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **Resource Policy Reader** (2026-11-12)
-- ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **Resource Policy Evaluator** (2026-11-12)
-- ![Permission added](https://img.shields.io/badge/-Permission%20added-007A53?style=for-the-badge) **User** (2026-11-12)
 <!-- WHATS_NEW_END -->
 
 ---
