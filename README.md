@@ -73,17 +73,6 @@ This keeps the one remaining manual step — seeding a task for a role Microsoft
 - ![Role removed](https://img.shields.io/badge/-Role%20removed-DC2626?style=for-the-badge) **Organizational Data Source Reader** (2026-11-22)
 - ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **Organizational Data Source Reader** (2026-11-21)
 - ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **B2B Policy Administrator** (2026-11-18)
-- ![Permission added](https://img.shields.io/badge/-Permission%20added-007A53?style=for-the-badge) **Global Administrator** (2026-11-16)
-- ![Permission added](https://img.shields.io/badge/-Permission%20added-007A53?style=for-the-badge) **User** (2026-11-16)
-- ![Permission added](https://img.shields.io/badge/-Permission%20added-007A53?style=for-the-badge) **AI Administrator** (2026-11-16)
-- ![Permission added](https://img.shields.io/badge/-Permission%20added-007A53?style=for-the-badge) **Agent ID Administrator** (2026-11-16)
-- ![Description updated](https://img.shields.io/badge/-Description%20updated-9A6700?style=for-the-badge) **Resource Policy Administrator** (2026-11-13)
-- ![Description updated](https://img.shields.io/badge/-Description%20updated-9A6700?style=for-the-badge) **Resource Policy Reader** (2026-11-13)
-- ![Description updated](https://img.shields.io/badge/-Description%20updated-9A6700?style=for-the-badge) **Resource Policy Evaluator** (2026-11-13)
-- ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **Resource Policy Administrator** (2026-11-12)
-- ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **Resource Policy Reader** (2026-11-12)
-- ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **Resource Policy Evaluator** (2026-11-12)
-- ![Permission added](https://img.shields.io/badge/-Permission%20added-007A53?style=for-the-badge) **User** (2026-11-12)
 <!-- WHATS_NEW_END -->
 
 ---
