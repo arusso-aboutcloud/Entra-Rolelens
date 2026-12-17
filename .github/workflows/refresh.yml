@@ -41,7 +41,13 @@ jobs:
             exit 0
           fi
           today="$(date -u +%Y-%m-%d)"
-          last="$(curl -fsS https://entrarolelens.aboutcloud.io/api/status | python3 -c 'import json,sys; print(json.load(sys.stdin).get("last_updated",""))' || true)"
+          # Fetch into a variable first rather than piping curl straight into
+          # python3 -- that "download | interpreter" shape is exactly what
+          # OpenSSF Scorecard's Pinned-Dependencies check flags as an
+          # unpinned download-then-run, even though this just parses a JSON
+          # status response rather than executing anything remote.
+          status_json="$(curl -fsS https://entrarolelens.aboutcloud.io/api/status || echo '{}')"
+          last="$(python3 -c 'import json,sys; print(json.loads(sys.argv[1]).get("last_updated",""))' "$status_json" 2>/dev/null || true)"
           echo "today=$today last_updated=$last"
           if [ "$today" = "$last" ]; then
             echo "already_done=true" >> "$GITHUB_OUTPUT"
