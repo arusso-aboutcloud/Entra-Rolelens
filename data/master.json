@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:23:02.512156+00:00",
+  "generated_at": "2026-12-17T18:41:01.409873+00:00",
   "role_count": 150,
   "task_count": 238,
   "shadow_role_count": 11,
@@ -2780,6 +2780,9 @@
         "microsoft.directory/devices/delete",
         "microsoft.directory/devices/disable",
         "microsoft.directory/devices/enable",
+        "microsoft.directory/devices/extensionAttributeSet1/update",
+        "microsoft.directory/devices/extensionAttributeSet2/update",
+        "microsoft.directory/devices/extensionAttributeSet3/update",
         "microsoft.directory/devices/permissions/update",
         "microsoft.directory/signInReports/allProperties/read",
         "microsoft.office365.serviceHealth/allEntities/allTasks"

@@ -1053,5 +1053,24 @@
     },
     "scenario": "When a security incident response team launches an investigation into a potential data breach, the Microsoft Entra tenant administrator may assign this role to a team member to allow them to quickly read organizational data source configurations, data quality reports, and metadata in Microsoft 365, providing valuable insights into the incident without requiring extensive setup or configuration of data ingestion connections. This temporary assignment, facilitated through the Microsoft Entra admin center or Microsoft Graph, enables the team member to access all entities and properties, supporting a swift and informed response to the incident.",
     "previously_removed_date": "2026-11-22"
+  },
+  {
+    "date": "2026-12-17",
+    "change_type": "MODIFIED",
+    "role_id": "7698a772-787b-4ac8-901f-60d6b08affd2",
+    "role_name": "Cloud Device Administrator",
+    "field": "permissions",
+    "detail": "3 permissions added",
+    "added_permissions": [
+      "microsoft.directory/devices/extensionAttributeSet1/update",
+      "microsoft.directory/devices/extensionAttributeSet2/update",
+      "microsoft.directory/devices/extensionAttributeSet3/update"
+    ],
+    "undocumented_permissions": [
+      "microsoft.directory/devices/extensionAttributeSet1/update",
+      "microsoft.directory/devices/extensionAttributeSet2/update",
+      "microsoft.directory/devices/extensionAttributeSet3/update"
+    ],
+    "scenario": "When a new employee is onboarded and their device needs to be updated with custom attributes for organizational tracking, the Cloud Device Administrator can now modify specific extension attributes on the device object in Azure AD, allowing for more detailed device management and categorization."
   }
 ]
