@@ -1086,5 +1086,24 @@
       "microsoft.directory/devices/extensionAttributeSet3/update"
     ],
     "scenario": "Tenant admins should be aware that users assigned to this role can no longer update certain custom extension attributes on device objects, which may impact existing automations or workflows that relied on these permissions to manage devices in Microsoft Entra ID."
+  },
+  {
+    "date": "2026-12-18",
+    "change_type": "MODIFIED",
+    "role_id": "7698a772-787b-4ac8-901f-60d6b08affd2",
+    "role_name": "Cloud Device Administrator",
+    "field": "permissions",
+    "detail": "3 permissions added",
+    "added_permissions": [
+      "microsoft.directory/devices/extensionAttributeSet1/update",
+      "microsoft.directory/devices/extensionAttributeSet2/update",
+      "microsoft.directory/devices/extensionAttributeSet3/update"
+    ],
+    "undocumented_permissions": [
+      "microsoft.directory/devices/extensionAttributeSet1/update",
+      "microsoft.directory/devices/extensionAttributeSet2/update",
+      "microsoft.directory/devices/extensionAttributeSet3/update"
+    ],
+    "scenario": "When a new device is enrolled in Microsoft Entra ID, users assigned to this role can now update specific custom extension attributes, such as those used to track device location or ownership, allowing for more detailed device management and automation during the initial device setup process."
   }
 ]
