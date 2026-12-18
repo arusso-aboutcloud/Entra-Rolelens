@@ -69,6 +69,7 @@ This keeps the one remaining manual step — seeding a task for a role Microsoft
 > Auto-generated from the nightly pipeline · Last updated by GitHub Actions
 
 <!-- WHATS_NEW_START -->
+- ![Permission removed](https://img.shields.io/badge/-Permission%20removed-DC2626?style=for-the-badge) **Cloud Device Administrator** (2026-12-18)
 - ![Permission added](https://img.shields.io/badge/-Permission%20added-007A53?style=for-the-badge) **Cloud Device Administrator** (2026-12-17)
 - ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **Organizational Data Source Reader** (2026-11-24)
 - ![Role removed](https://img.shields.io/badge/-Role%20removed-DC2626?style=for-the-badge) **Organizational Data Source Reader** (2026-11-22)

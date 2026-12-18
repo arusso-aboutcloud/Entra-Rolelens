@@ -1072,5 +1072,19 @@
       "microsoft.directory/devices/extensionAttributeSet3/update"
     ],
     "scenario": "When a new employee is onboarded and their device needs to be updated with custom attributes for organizational tracking, the Cloud Device Administrator can now modify specific extension attributes on the device object in Azure AD, allowing for more detailed device management and categorization."
+  },
+  {
+    "date": "2026-12-18",
+    "change_type": "MODIFIED",
+    "role_id": "7698a772-787b-4ac8-901f-60d6b08affd2",
+    "role_name": "Cloud Device Administrator",
+    "field": "permissions",
+    "detail": "3 permissions removed",
+    "removed_permissions": [
+      "microsoft.directory/devices/extensionAttributeSet1/update",
+      "microsoft.directory/devices/extensionAttributeSet2/update",
+      "microsoft.directory/devices/extensionAttributeSet3/update"
+    ],
+    "scenario": "Tenant admins should be aware that users assigned to this role can no longer update certain custom extension attributes on device objects, which may impact existing automations or workflows that relied on these permissions to manage devices in Microsoft Entra ID."
   }
 ]
