@@ -75,7 +75,6 @@ This keeps the one remaining manual step — seeding a task for a role Microsoft
 - ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **Organizational Data Source Reader** (2026-11-24)
 - ![Role removed](https://img.shields.io/badge/-Role%20removed-DC2626?style=for-the-badge) **Organizational Data Source Reader** (2026-11-22)
 - ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **Organizational Data Source Reader** (2026-11-21)
-- ![New role](https://img.shields.io/badge/-New%20role-007A53?style=for-the-badge) **B2B Policy Administrator** (2026-11-18)
 <!-- WHATS_NEW_END -->
 
 ---
