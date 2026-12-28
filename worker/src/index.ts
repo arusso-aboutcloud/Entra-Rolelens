@@ -813,7 +813,15 @@ export default {
     if (path === "/api/diff")   return handleDiff(url, env);
 
     const roleMatch = path.match(/^\/api\/role\/([^/]+)$/);
-    if (roleMatch) return handleRole(decodeURIComponent(roleMatch[1]), env);
+    if (roleMatch) {
+      let roleId: string;
+      try {
+        roleId = decodeURIComponent(roleMatch[1]);
+      } catch {
+        return badRequest("Malformed role id");
+      }
+      return handleRole(roleId, env);
+    }
 
     return json({ error: "Not found" }, 404);
   },
