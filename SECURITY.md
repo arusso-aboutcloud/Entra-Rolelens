@@ -108,9 +108,23 @@ Include as much as possible:
 
 ## Dependency Security
 
-- **Dependabot** is enabled for npm (worker) and Python (pipeline) dependencies
-- **Trivy** runs a filesystem vulnerability scan on every push and pull request
-  (`trivy.yml`), with results uploaded to GitHub Security → Code scanning alerts
+- **Dependabot** is enabled for npm (worker) and Python (pipeline) dependencies,
+  and auto-merges once required checks pass
+- **Auto-patch worker deps** (`auto-patch-deps.yml`) runs weekly to catch
+  advisories on **transitive** dependencies Dependabot can't bump directly
+  (a parent package pins the version). It applies a semver-safe `overrides`
+  fix, opens a PR, and auto-merges once CI is green. Anything needing a
+  major version bump is escalated to a tracking issue instead of auto-applied
+- **Trivy** runs a filesystem vulnerability scan and a misconfiguration scan
+  on every push and pull request (`trivy.yml`), with results uploaded to
+  GitHub Security → Code scanning alerts. Both checks are required status
+  checks on `master` — a PR cannot merge without them passing
+- **CodeQL** (GitHub's default code scanning setup) analyzes every push to
+  `master` for Python, GitHub Actions, and JavaScript/TypeScript
+- **OpenSSF Scorecard** runs weekly, scoring the repo's supply-chain security
+  posture (pinned dependencies, branch protection, CI hardening, etc.)
+- An **SBOM** (CycloneDX format, worker + pipeline) is generated on every run
+  of `trivy.yml` and retained as a build artifact for 90 days
 
 ---
 
